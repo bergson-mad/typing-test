@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Typing Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+
+<div class="container">
+
+    <header class="header">
+        <h1>Typing Test</h1>
+        <div class="header-right">
+            <button id="theme-toggle">Dark mode</button>
+            <div id="timer" class="timer-pill">60</div>
+        </div>
+    </header>
+
+    <section id="article-box">
+        <div class="article-header">
+            <h3>Text to Copy</h3>
+            <span id="word-count"></span>
+        </div>
+        <p id="article-text">Loading text...</p>
+    </section>
+
+    <section class="controls-top">
+        <button id="start-btn" disabled>START</button>
+        <button id="reset-btn">RESET</button>
+    </section>
+
+    <section class="typing-wrapper">
+        <!-- This is the “input area” space -->
+        <textarea id="typing-area" placeholder="Press START to begin..." disabled></textarea>
+        <div id="typing-result" class="typing-result hidden"></div>
+    </section>
+
+    <section class="controls-bottom">
+        <button id="check-btn">CHECK</button>
+        <button id="redo-btn" disabled>REDO</button>
+    </section>
+
+    <section id="history-panel">
+        <h3>Results History</h3>
+        <ul id="history-list"></ul>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg width="260" height="60" viewBox="0 0 260 60" xmlns="http://www.w3.org/2000/svg">
+  <rect width="260" height="60" rx="10" fill="#0f172a"/>
+  <text x="30" y="38" font-family="Segoe UI, sans-serif" font-size="26" fill="#ffffff" font-weight="600">
+    Typing Test
+  </text>
+  <rect x="180" y="18" width="50" height="24" rx="4" fill="#22c55e"/>
+  <text x="188" y="35" font-family="Segoe UI, sans-serif" font-size="14" fill="#ffffff" font-weight="600">
+    Start
+  </text>
+</svg>
