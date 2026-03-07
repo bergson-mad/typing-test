@@ -59,16 +59,9 @@ Results history panel.
 Dark/light theme toggle.
 
 🖼️ Screenshots
-Add your own screenshots here after running the app.
+![Screenshot 1](assets\screenshot-1.png)
+![Screenshot 1](assets\screenshot-2.png)
 
-Code
-/assets/screenshot-1.png
-/assets/screenshot-2.png
-Example placeholder:
-
-<p align="center">
-<img src="assets/screenshot-placeholder.png" width="600">
-</p>
 
 📂 Project Structure
 Code
